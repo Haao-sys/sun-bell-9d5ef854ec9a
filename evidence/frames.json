@@ -1,0 +1,44 @@
+[
+  {
+    "shot": "SH010",
+    "mid": 23,
+    "delivered": "8366fa3755e2a0c0960126355690e9525233fd64c52657bed0470dd101788448",
+    "rerender": "8366fa3755e2a0c0960126355690e9525233fd64c52657bed0470dd101788448",
+    "identical": true
+  },
+  {
+    "shot": "SH020",
+    "mid": 79,
+    "delivered": "c90cb0cfe73604906d13a233bc09cbf1379b87b09d953dee2008125187014afa",
+    "rerender": "c90cb0cfe73604906d13a233bc09cbf1379b87b09d953dee2008125187014afa",
+    "identical": true
+  },
+  {
+    "shot": "SH030",
+    "mid": 133,
+    "delivered": "8c420f19225d284dc0b73ecc39f154578c385a84bd21d32184e918887052bc88",
+    "rerender": "8c420f19225d284dc0b73ecc39f154578c385a84bd21d32184e918887052bc88",
+    "identical": true
+  },
+  {
+    "shot": "SH040",
+    "mid": 172,
+    "delivered": "82c085f0449da53496fb1483523b277a2627102ff3e7c2adc06ae5b23fef095c",
+    "rerender": "82c085f0449da53496fb1483523b277a2627102ff3e7c2adc06ae5b23fef095c",
+    "identical": true
+  },
+  {
+    "shot": "SH050",
+    "mid": 215,
+    "delivered": "76d9e9382ebcba4c8420dc6ac514802acc1482e91a0563d922231ca2c6b9ffbb",
+    "rerender": "76d9e9382ebcba4c8420dc6ac514802acc1482e91a0563d922231ca2c6b9ffbb",
+    "identical": true
+  },
+  {
+    "shot": "SH060",
+    "mid": 264,
+    "delivered": "d0c832270bf4e6c5e23581c6e2a064c85fa5184575955c3a64697906d3069600",
+    "rerender": "d0c832270bf4e6c5e23581c6e2a064c85fa5184575955c3a64697906d3069600",
+    "identical": true
+  }
+]

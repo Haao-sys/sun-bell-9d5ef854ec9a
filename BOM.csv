@@ -1,0 +1,11 @@
+item,category,version,origin,distributed,evidence,attribution
+Art and animation,AI-assisted original,SunBell,LanternProof,yes,01_project/SunBell.blend,optional LanternProof
+"Render, film and previews",self-rendered from the scene,1,LanternProof,yes,evidence/frames.json,optional LanternProof
+"Utilities, notes and evidence",AI-assisted original,1,LanternProof,yes,RIGHTS.md,optional LanternProof
+"Third-party art, music, sound or footage",none,n/a,none,no,RIGHTS.md,n/a
+Blender and bpy,production and verification tool,4.5.18 LTS,Blender Foundation,no,https://www.blender.org/about/license/,GPL tools separate
+CPython,script runner,3.11.9,Python Software Foundation,no,https://docs.python.org/3/license.html,tool only
+NumPy,array tool,1.26.4,NumPy developers,no,https://numpy.org/doc/1.26/license.html,tool only
+imageio-ffmpeg,FFmpeg bridge,0.6.0,imageio contributors,no,https://github.com/imageio/imageio-ffmpeg/blob/main/LICENSE,tool only
+FFmpeg and libx264,offline encoding,7.1,FFmpeg and x264 developers,no,https://ffmpeg.org/legal.html,tool only
+Browser and local UI fonts,raster layout for preview sheets,system,local installation,no,08_preview/overview.png,no font files included

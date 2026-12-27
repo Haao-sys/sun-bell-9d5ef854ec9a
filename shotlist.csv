@@ -1,0 +1,7 @@
+shot,camera,first,mid,last,frames,seconds,fps,action,images,contacts,sample,compare
+SH010,SH010 | The watch,1,23,46,46,1.916667,24,从山间石台朝铜钟推进。守钟人摊开右掌，第一点火亮起。,04_render/SH010/F_%04d.png,08_preview/SH010/contact.png,08_preview/SH010/small.mp4,08_preview/SH010/check.png
+SH020,SH020 | Kindle,47,79,111,65,2.708333,24,镜头绕到掌边，零散火星汇入掌心。火球逐渐变亮。,04_render/SH020/F_%04d.png,08_preview/SH020/contact.png,08_preview/SH020/small.mp4,08_preview/SH020/check.png
+SH030,SH030 | A step into the throw,112,133,154,43,1.791667,24,守钟人回身引臂，跨步投出。掌心收势，火球离手。,04_render/SH030/F_%04d.png,08_preview/SH030/contact.png,08_preview/SH030/small.mp4,08_preview/SH030/check.png
+SH040,SH040 | Ember trail,155,172,189,35,1.458333,24,镜头沿着三股焰尾平移。火球飞过日晷，朝钟面逼近。,04_render/SH040/F_%04d.png,08_preview/SH040/contact.png,08_preview/SH040/small.mp4,08_preview/SH040/check.png
+SH050,SH050 | Strike the boss,190,215,240,51,2.125000,24,钟心爆开一道金光，放射焰、热浪和火星由内向外展开，铜钟被撞得向后摆。,04_render/SH050/F_%04d.png,08_preview/SH050/contact.png,08_preview/SH050/small.mp4,08_preview/SH050/check.png
+SH060,SH060 | Echo,241,264,288,48,2.000000,24,火星熄灭，守钟人放松肩膀，钟下的灯光一直延伸向远方。,04_render/SH060/F_%04d.png,08_preview/SH060/contact.png,08_preview/SH060/small.mp4,08_preview/SH060/check.png

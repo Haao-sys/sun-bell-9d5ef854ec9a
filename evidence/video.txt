@@ -1,0 +1,11 @@
+python 05_edit/encode.py --out .
+Encoder FFmpeg 7.1-essentials_build-www.gyan.dev via imageio-ffmpeg 0.6.0 H.264 / bt709 / yuv420p / no audio
+proxy small.mp4 1-46 | 640x360 | 46 frames | 24 fps | 1.916667s | adjacent samples mean 6.8555, max 8.8974 | 102460 B | SHA256 68ac8e7b757c53d79cd46e8e97d650a74a1f52bdfc75d29e83ea1a923588edca
+proxy small.mp4 47-111 | 640x360 | 65 frames | 24 fps | 2.708333s | adjacent samples mean 4.3373, max 6.2628 | 158570 B | SHA256 66bc6de0a3250090c954a5d2e44e1ed1338c51d045736d0ea42f14da8955fc21
+proxy small.mp4 112-154 | 640x360 | 43 frames | 24 fps | 1.791667s | adjacent samples mean 9.0811, max 11.4783 | 101648 B | SHA256 da1e63e57293621ee18f41a00c8c0ea16b87167e5882375f4ea781b0030e03d0
+proxy small.mp4 155-189 | 640x360 | 35 frames | 24 fps | 1.458333s | adjacent samples mean 18.1456, max 21.5653 | 86390 B | SHA256 0315a145495e582d1cda65f294400f267b8be9d3e330cf6d4d40650bc6e92372
+proxy small.mp4 190-240 | 640x360 | 51 frames | 24 fps | 2.125000s | adjacent samples mean 13.3717, max 24.4378 | 112666 B | SHA256 6eac39cd4efb9f9d77f26b7b5a0c46b8e60a161f19f53baaed7821c0bb102610
+proxy small.mp4 241-288 | 640x360 | 48 frames | 24 fps | 2.000000s | adjacent samples mean 7.6963, max 9.4380 | 97499 B | SHA256 b42dc597e792f0f2df96cafa034b3c376a6279a81b6a128ae0f1b1e0208eeea0
+Unique PNG 16-bit images: 288
+master SunBell.mp4 1-288 | 1280x720 | 288 frames | 24 fps | 12.000000s | adjacent samples mean 10.2763, max 36.6350 | 13407311 B | SHA256 ead6c11408207bc65ffa38068fae0bfc621c6540f1b7f147bc2c87aaa0c6566a
+PASS

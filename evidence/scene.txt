@@ -1,0 +1,12 @@
+python verify.py
+Bpy 4.5.18 LTS SHA256 8a9c7fcc1527b4a772924cc1937f39fe48fa2218e760f7708ea96547b60ef464
+Objects 1157 materials 76 actions 179 rigs 1 bones 31
+Effects 9 geometry nodes 10 links 8 shader nodes 3 compositor nodes 55 embers
+Skin vertices [336, 336, 400] blended [140, 140, 160]
+Skin peak displacement m [0.7786, 1.1889, 0.5392] bone length max error mm 0.001573 peak turn deg (21.7096, 111, 'Cuff.R')
+Camera travel m [7.1849, 0.7403, 1.9867, 3.4468, 4.4179, 7.2683] center offscreen [] visible 161 obscured [] 0
+Charge [(1, 2e-05), (30, 0.01232), (77, 0.15615), (118, 0.22793), (143, 0.24556), (190, 0.27673), (194, 0.5836), (204, 2e-05)] socket frames 114 max error mm 0.0
+Flight x delta 5.8575 minimum dx 0.07155 first contact [190]
+Gap / burst diagonal / bell rad [(143, 5.8775, 0.0, -0.0), (189, 0.1182, 0.0, -0.0), (190, -0.0113, 0.757, -0.0), (191, 0.0498, 1.919, -0.0851), (194, 0.1565, 5.406, -0.2806), (200, 0.5913, 5.328, -0.2772)]
+Rays 42, shock rings 4, trails 3, mesh tests
+288 frames / 12 seconds / 24 fps / RGB 16 / 1280x720 / PASS
